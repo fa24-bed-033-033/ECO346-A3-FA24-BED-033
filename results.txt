@@ -1,0 +1,108 @@
+Map units: 177
+
+=== Q1.1 ===
+Countries with a 2023 solar share (after removing aggregates): 210
+
+=== Q1.2 ===
+Join on ISO_A3    : 167 of 177 map units receive a value
+Join on ISO_A3_EH : 169 of 177 map units receive a value
+Join on ADM0_A3   : 167 of 177 map units receive a value
+Best key: ISO_A3_EH
+
+=== Q1.3 ===
+Map units (excl. Antarctica) with no value: 7
+   French Southern and Antarctic Lands (ATF)
+   Kosovo (-99)
+   Lesotho (LSO)
+   Northern Cyprus (-99)
+   Somaliland (-99)
+   Ukraine (UKR)
+   Western Sahara (ESH)
+Data rows with no map unit: 41
+   American Samoa (ASM)
+   Antigua and Barbuda (ATG)
+   Aruba (ABW)
+   Bahrain (BHR)
+   Barbados (BRB)
+   Bermuda (BMU)
+   British Virgin Islands (VGB)
+   Cape Verde (CPV)
+   Cayman Islands (CYM)
+   Comoros (COM)
+   Cook Islands (COK)
+   Dominica (DMA)
+   Faroe Islands (FRO)
+   French Guiana (GUF)
+   French Polynesia (PYF)
+   Gibraltar (GIB)
+   Grenada (GRD)
+   Guadeloupe (GLP)
+   Guam (GUM)
+   Hong Kong (HKG)
+   Kiribati (KIR)
+   Macao (MAC)
+   Maldives (MDV)
+   Malta (MLT)
+   Martinique (MTQ)
+   Mauritius (MUS)
+   Montserrat (MSR)
+   Nauru (NRU)
+   Reunion (REU)
+   Saint Helena (SHN)
+   Saint Kitts and Nevis (KNA)
+   Saint Lucia (LCA)
+   Saint Pierre and Miquelon (SPM)
+   Saint Vincent and the Grenadines (VCT)
+   Samoa (WSM)
+   Sao Tome and Principe (STP)
+   Seychelles (SYC)
+   Singapore (SGP)
+   Tonga (TON)
+   Turks and Caicos Islands (TCA)
+   United States Virgin Islands (VIR)
+ISO_A3 problem units:
+   Norway: ISO_A3=-99, ISO_A3_EH=NOR, ADM0_A3=NOR
+   France: ISO_A3=-99, ISO_A3_EH=FRA, ADM0_A3=FRA
+   Northern Cyprus: ISO_A3=-99, ISO_A3_EH=-99, ADM0_A3=CYN
+   Somaliland: ISO_A3=-99, ISO_A3_EH=-99, ADM0_A3=SOL
+   Kosovo: ISO_A3=-99, ISO_A3_EH=-99, ADM0_A3=KOS
+
+=== Q1.4 ===
+N = 33, k = 33, focus country = Canada (CAN)
+2023 solar share: 1.31%
+Has a map unit after the join: True
+
+=== Q2.1 ===
+                         Web Mercator (EPSG:3857) %  Equal Earth (EPSG:8857) %
+CONTINENT                                                                     
+Asia                                           14.4                       23.1
+Africa                                         10.2                       22.2
+North America                                  34.6                       18.1
+Europe                                         31.1                       17.1
+South America                                   6.4                       13.2
+Oceania                                         3.3                        6.3
+Seven seas (open ocean)                         0.0                        0.0
+
+=== Q3.1 ===
+Countries with a value in both 2013 and 2023: 210
+Countries on the map with a change: 169
+  of which fall (change < 0): 1
+  of which no change (= 0): 20
+  of which rise (> 0): 148
+Largest increase (on map): Palestine = 40.00 pp (0.00% -> 40.00%)
+Largest increase (all data rows): Cook Islands = 50.00 pp
+   fall: Slovakia -0.004 pp
+Focus country Canada: 1.08 pp
+   (0.23% in 2013 -> 1.31% in 2023)
+
+=== Bonus ===
+Countries in cartogram (have 2023 population): 169
+Dorling iterations: 600
+Simple mean solar share (countries): 4.80%
+Population-weighted mean solar share: 4.98%
+   India: pop 1438 m, solar 6.02%
+   China: pop 1411 m, solar 6.18%
+   United States of America: pop 337 m, solar 5.62%
+   Indonesia: pop 281 m, solar 0.20%
+   Pakistan: pop 248 m, solar 6.60%
+   Nigeria: pop 228 m, solar 0.27%
